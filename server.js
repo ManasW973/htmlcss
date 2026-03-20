@@ -10,8 +10,8 @@ const server = http.createServer( function( request,response ) {
         case '/index.html':
             sendFile( response, 'index.html' );
             break;
-        case '/public/wpi.png':
-            sendFile( response, 'public/wpi.png' );
+        case '/public/wpi.jpg':
+            sendFile( response, 'public/wpi.jpg' );
             break;
         case '/public/mystyles.css':
             sendFile( response, 'public/mystyles.css' );
